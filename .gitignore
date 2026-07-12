@@ -1,0 +1,24 @@
+# Dependências
+node_modules/
+
+# Build
+dist/
+dist-ssr/
+
+# Capacitor / Android (gerado por `npx cap sync android`)
+android/
+
+# Ambiente
+.env
+.env.local
+.env.*.local
+
+# Editor / SO
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+*.local
+
+# Logs
+*.log
+npm-debug.log*
